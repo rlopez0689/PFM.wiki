@@ -10,4 +10,4 @@
 
 >VIVANCO GARCIA RAUL -- raul.vivanco@opendeusto.es 
 
->QUISHPI BETUN LUIS HERNAN -- raul.vivanco@opendeusto.es
+>QUISHPI BETUN LUIS HERNAN -- luis.quishpi@gmail.com 
