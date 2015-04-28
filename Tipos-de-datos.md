@@ -1,0 +1,1 @@
+**No utilicéis tipos de datos primitivos**
