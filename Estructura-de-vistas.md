@@ -1,6 +1,6 @@
-Todos los nombres de archivos en inglés, el contenido en español(Mexicano).
+Todos los nombres de archivos en inglés en minúsculas, el contenido en español.
 
-MODULE_NAME = El nombre del modulo ej. Project, Contract, Employee.. etc.
-ACTION_NAME = Create, Edit, Show (Para consultar), Index (Para listar)
+MODULE_NAME = El nombre del modulo ej. project, contract, employee.. etc.
+ACTION_NAME = create, edit, show (Para consultar), index (Para listar)
 
 webroot/pages/{ENTITY_NAME}/{ACTION_NAME}
