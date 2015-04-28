@@ -5,4 +5,6 @@ ACTION_NAME = create, edit, show (Para consultar), index (Para listar)
 
 webroot/pages/{ENTITY_NAME}/{ACTION_NAME}
 
-Ej.: webroot/pages/contract/create.xhtml
+Ej.: 
+webroot/pages/contract/index.xhtml
+webroot/pages/contract/create.xhtml
